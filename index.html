@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamEase - Online Examination</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>ExamEase</h1>
+        <p>Smart Online Examination System</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Dashboard -->
+        <section id="dashboard" class="card">
+            <h2>Welcome to ExamEase!</h2>
+            <p>Test your knowledge with our online assessment.</p>
+
+            <div class="info">
+                <div>
+                    <h3>10</h3>
+                    <p>Questions</p>
+                </div>
+                <div>
+                    <h3>10 Min</h3>
+                    <p>Duration</p>
+                </div>
+                <div>
+                    <h3>10</h3>
+                    <p>Total Marks</p>
+                </div>
+            </div>
+
+            <label for="studentName">Enter Your Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Your name">
+
+            <button onclick="startExam()">Start Exam</button>
+        </section>
+
+        <!-- Examination -->
+        <section id="exam" class="card hidden">
+
+            <div class="exam-header">
+                <h2>Online Examination</h2>
+                <div class="timer">
+                    Time Left: <span id="timer">10:00</span>
+                </div>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <p id="questionNumber"></p>
+            <h3 id="question"></h3>
+
+            <div id="options"></div>
+
+            <div class="navigation">
+                <button id="prevBtn" onclick="previousQuestion()">
+                    Previous
+                </button>
+
+                <button id="nextBtn" onclick="nextQuestion()">
+                    Next
+                </button>
+
+                <button id="submitBtn" onclick="submitExam()">
+                    Submit Exam
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Results -->
+        <section id="result" class="card hidden">
+            <h2>Examination Completed!</h2>
+
+            <h3 id="greeting"></h3>
+
+            <div class="score-box">
+                <h1 id="score"></h1>
+                <p id="percentage"></p>
+                <h3 id="feedback"></h3>
+            </div>
+
+            <h3>Answer Review</h3>
+            <div id="review"></div>
+
+            <button onclick="restartExam()">Take Another Exam</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ExamEase | Online Assessment System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
